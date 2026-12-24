@@ -6,7 +6,10 @@
     {t:'إعلان FIONKAT', d:'ثلاث عوالم في إعلان واحد — ٣٠ ثانية.', s:'assets/media/fionkat-new.mp4', p:'assets/posters/fionkat-new.jpg'},
     {t:'إعلان عرون', d:'إعلان كامل — ٥٩ ثانية.', s:'assets/media/aron.mp4', p:'assets/posters/aron.jpg'},
     {t:'فرخة كرتونية قصيرة', d:'موشن كرتوني — ٧ ثواني.', s:'assets/media/chick.mp4', p:'assets/posters/chick.jpg'},
-    {t:'تيزر DEDE', d:'تيزر إطلاق — ١٩ ثانية.', s:'assets/media/dede.mp4', p:'assets/posters/dede.jpg'}
+    {t:'تيزر DEDE', d:'تيزر إطلاق — ١٩ ثانية.', s:'assets/media/dede.mp4', p:'assets/posters/dede.jpg'},
+    {t:'جولة على كتالوج نيجار', d:'شرح الكتالوج — دقيقة و٢٧ ثانية.', s:'assets/media/nejar-tour.mp4', p:'assets/posters/nejar-tour.jpg'},
+    {t:'إعلان نيجار (الشرطة في الشعر)', d:'إعلان — ٥٨ ثانية.', s:'assets/media/nejar-ad.mp4', p:'assets/posters/nejar-ad.jpg'},
+    {t:'كارتون قصير: التلاجة اللي بتتكلم', d:'موشن كرتوني 3D — ٨٢ ثانية.', s:'assets/media/cartoon-fridge.mp4', p:'assets/posters/cartoon-fridge.jpg'}
   ];
   var LAND=[
     {t:'أرض ٨٠٦ م² في الحصن', d:'فيديو أرض لقطة ١ — ٤٩.٦ ثانية.', s:'assets/media/luqta-v8.mp4', p:'assets/posters/luqta-v8.jpg'},
