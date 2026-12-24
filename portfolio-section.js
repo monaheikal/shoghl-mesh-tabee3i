@@ -46,6 +46,12 @@
     var land=section('شغل العقارات'); land.setAttribute('data-portfolio-added','1');
     frag.appendChild(land);
     LAND.forEach(function(f){ frag.appendChild(film(f)); });
+    var more=document.createElement('section'); more.className='file-group'; more.setAttribute('data-portfolio-added','1');
+    var box=document.createElement('div'); box.className='file-text';
+    var p=document.createElement('p'); p.className='file-p';
+    var a=document.createElement('a'); a.href='portfolio/'; a.textContent='شوف البورتفوليو كامل';
+    p.appendChild(a);
+    box.appendChild(p); more.appendChild(box); frag.appendChild(more);
     if(anchor && anchor.parentNode) anchor.parentNode.insertBefore(frag, anchor);
     else root.appendChild(frag);
   }

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بورتفوليو شغل مش طبيعي</title>
+<style>
+:root{--ink:#241b1b;--muted:#6b5c5c;--line:#e8ddda;--bg:#faf6f3;--card:#fff;--brand:#8a1c1c;--gold:#c99a2e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Tahoma,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;line-height:1.75}
+.wrap{max-width:980px;margin:0 auto;padding:28px 18px 64px}
+header.top{text-align:center;padding:18px 0 10px}
+h1{font-size:30px;margin:0 0 6px}
+.tag{color:var(--muted);margin:0 0 14px}
+.intro{max-width:640px;margin:0 auto 18px;color:#3d3232}
+.btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0 6px}
+.btn{display:inline-block;padding:10px 18px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-ghost{border:1.5px solid var(--brand);color:var(--brand)}
+h2.group{font-size:21px;margin:38px 0 6px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+.work{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:16px 0}
+.work h3{margin:0 0 2px;font-size:19px}
+.kind{color:var(--gold);font-size:13px;font-weight:700;margin:0 0 10px}
+video{width:100%;max-height:70vh;border-radius:12px;background:#000;display:block;margin:10px 0}
+.lines{margin:8px 0 0}
+.line{margin:6px 0}
+.line b{display:block;font-size:13px;color:var(--brand)}
+.line span{font-size:15px}
+a.inline{color:var(--brand);font-weight:700}
+footer.end{text-align:center;margin-top:44px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <h1>شغل مش طبيعي</h1>
+  <p class="tag">منى هيكل — كتالوجات ومواقع وإعلانات فيديو</p>
+  <p class="intro">ده شغلي كله في مكان واحد: كتالوجات أونلاين، مواقع، وإعلانات فيديو. تحت كل شغلة هتلاقي ٣ سطور: كانت المشكلة إيه، وعملت إيه، وطلع إيه — والفيديو بيتفتح لما تدوس عليه.</p>
+  <div class="btns">
+    <a class="btn btn-primary" href="https://www.facebook.com/profile.php?id=61596904195570" target="_blank" rel="noopener">ابعتي رسالة للصفحة</a>
+    <a class="btn btn-ghost" href="../">الموقع</a>
+  </div>
+</header>
+<div id="works"></div>
+<footer class="end">
+  <p>منى هيكل · شغل مش طبيعي</p>
+  <p><a class="inline" href="https://www.facebook.com/profile.php?id=61596904195570" target="_blank" rel="noopener">صفحة شغل مش طبيعي على فيسبوك</a> · <a class="inline" href="../">الموقع</a></p>
+</footer>
+</div>
+<script>
+var WORKS=[
+ {g:'كتالوجات ومواقع',items:[
+  {k:'كتالوج أونلاين',t:'كتالوج نيجار',
+   p:'براند عناية طبيعية بالشعر عنده ٢٥ منتج، وكل منتج له أحجام وأسعار وصور. العميلة محتاجة تشوفهم كلهم في مكان واحد وتطلب من غير لف.',
+   d:'عملت كتالوج بالعربي من ٨ أقسام. كل منتج فيه صوره ووصفه وحجمه وسعره، وزرار «اطلبي» بيفتح واتساب البراند برسالة جاهزة فيها اسم المنتج وسعره.',
+   r:'٢٥ منتج في ٨ أقسام على لينك واحد يتفتح من الموبايل. وصاحبة البراند بتعدّل الأسعار والمنتجات من شيت بسيط من غير ما تلمس الكود.',
+   link:'https://monaheikal.github.io/nejar-organic/',linkText:'افتحي الكتالوج'},
+  {k:'كتالوج أونلاين',t:'كتالوج ديچا عباية',
+   p:'براند عبايات وملابس بيت بيعرض موديلاته في بوستات متفرقة. الزبونة مش بتلاقي الموديل واللون والمقاس بسهولة.',
+   d:'عملت كتالوج من ١٥ قطعة في ٣ أقسام، بشبكة صور زي المتاجر الكبيرة، وفيه بحث وفلتر بالقسم، وكل قطعة بتفتح بكل صورها وألوانها ومقاساتها وخامتها وسعرها، وزرار واتساب بالطلب جاهز.',
+   r:'الصفحة اتجرّبت على شاشات من ٣٦٠ لـ ٨٢٠ بكسل، والبحث والفلاتر وكل أزرار الواتساب اشتغلت في الاختبار.'},
+  {k:'موقع من صفحة واحدة',t:'موقع شغل مش طبيعي',
+   p:'مشروع جديد محتاج مكان واحد يشوف فيه الناس هو بيعمل إيه وشغله قبل ما يتكلموا معاه.',
+   d:'صممت وكتبت موقع صفحة واحدة بالعربي: تعريف بالفكرة، الخدمات، الشغل، وزرار تواصل. وبضيف عليه كل فيديو جديد.',
+   r:'الموقع منشور على لينك خاص، بيتفتح من أي موبايل، وكل شغل الفيديو عليه.',
+   link:'../',linkText:'افتحي الموقع'}
+ ]},
+ {g:'إعلانات فيديو',items:[
+  {k:'إعلان براند',t:'«إعلانك مش مجرد صورة.. إعلانك حكاية»',d:'إعلان البراند — ٢٣ ثانية، عمودي.',r:'جاهز للنشر على فيسبوك وتيك توك وريلز.',v:'hekaya'},
+  {k:'إعلان',t:'إعلان الفرخة',d:'إعلان كوميدي لمحل فراخ — ٣١ ثانية.',r:'جاهز للنشر.',v:'farkha'},
+  {k:'إعلان',t:'إعلان أسماء ناصر / محكمة الشعر',d:'فكرة درامية كوميدية: خدمة فرد الشعر كأنها قضية في محكمة — ٤٩ ثانية.',r:'اتنشر على صفحة شغل مش طبيعي.',v:'asmaa'},
+  {k:'إعلان',t:'إعلان FIONKAT',d:'ثلاث عوالم مختلفة في إعلان واحد، من الفكرة والسيناريو لتصميم الشخصيات والمونتاج — ٣٠ ثانية.',r:'جاهز للنشر.',v:'fionkat-new'},
+  {k:'إعلان',t:'إعلان عرون',d:'إعلان كامل من الفكرة للتنفيذ — ٥٩ ثانية.',r:'جاهز للنشر.',v:'aron'},
+  {k:'موشن كرتوني',t:'فرخة كرتونية قصيرة',d:'موشن كرتوني قصير — ٧ ثواني.',r:'جاهز للنشر.',v:'chick'},
+  {k:'تيزر',t:'تيزر DEDE',d:'تيزر إطلاق — ١٩ ثانية.',r:'جاهز للنشر.',v:'dede'},
+  {k:'شرح منتج',t:'جولة على كتالوج نيجار',d:'فيديو شرح للكتالوج بكل أقسامه ومنتجاته وأسعاره — دقيقة و٢٧ ثانية.',r:'بيستخدم كتعريف بالكتالوج للعميلات الجداد.',v:'nejar-tour'},
+  {k:'إعلان',t:'إعلان نيجار (الشرطة في الشعر)',d:'إعلان — ٥٨ ثانية.',r:'جاهز للنشر.',v:'nejar-ad'},
+  {k:'موشن كرتوني',t:'كارتون قصير: التلاجة اللي بتتكلم',d:'موشن كرتوني 3D — ٨٢ ثانية.',r:'جاهز للنشر.',v:'cute'}
+ ]},
+ {g:'شغل العقارات',items:[
+  {k:'فيديو أرض',t:'أرض ٨٠٦ م² في الحصن',d:'فيديو أرض لقطة ١ — ٤٩.٦ ثانية، بلوجو شغل مش طبيعي.',r:'جاهز للنشر.',v:'luqta-v8'},
+  {k:'فيديو أرض',t:'إطلالة على جبل الشيخ',d:'فيديو أرض لقطة ٢ — ٤١.٤ ثانية، بلوجو شغل مش طبيعي.',r:'جاهز للنشر.',v:'luqta-old'}
+ ]}
+];
+function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+var host=document.getElementById('works'),html='',n=0;
+WORKS.forEach(function(group){
+  html+='<h2 class="group">'+esc(group.g)+'</h2>';
+  group.items.forEach(function(w){
+    n++;
+    html+='<article class="work"><h3>'+n+' · '+esc(w.t)+'</h3><p class="kind">'+esc(w.k)+'</p>';
+    if(w.v){
+      var base=w.v==='cute'?'cartoon-fridge':w.v;
+      html+='<video controls playsinline preload="none" poster="../assets/posters/'+base+'.jpg" src="../assets/media/'+base+'.mp4" aria-label="'+esc(w.t)+'"></video>';
+    }
+    html+='<div class="lines">';
+    if(w.p) html+='<div class="line"><b>المشكلة</b><span>'+esc(w.p)+'</span></div>';
+    if(w.d) html+='<div class="line"><b>اللي عملته</b><span>'+esc(w.d)+'</span></div>';
+    if(w.r) html+='<div class="line"><b>النتيجة</b><span>'+esc(w.r)+'</span></div>';
+    html+='</div>';
+    if(w.link) html+='<p><a class="inline" href="'+esc(w.link)+'" target="_blank" rel="noopener">'+esc(w.linkText||'افتحي')+'</a></p>';
+    html+='</article>';
+  });
+});
+host.innerHTML=html;
+</script>
+</body>
+</html>
