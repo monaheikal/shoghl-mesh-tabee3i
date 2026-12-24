@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شغل مش طبيعي</title>
+<link rel="stylesheet" href="main.css">
+<script>
+window.instinctFile = Object.freeze({
+  initialRoute: '/',
+  route: function () {},
+  asset: function (p) { return new URL(p, document.baseURI).href; },
+  request: function () { return Promise.resolve({ status: 'unavailable' }); },
+  live: {
+    subscribe: function () { return function () {}; },
+    hold: function () {},
+    reveal: function () {}
+  }
+});
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script src="main.js"></script>
+</body>
+</html>
