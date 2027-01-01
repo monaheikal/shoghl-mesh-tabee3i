@@ -12578,6 +12578,12 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   // src/photos/fionkat.jpg
   var fionkat_default = "./assets/OSCF6LQP.jpg";
 
+  // src/photos/podcast-ep1.jpg
+  var podcast_cover_default = "./assets/posters/podcast-ep1.jpg";
+
+  // src/photos/reel-noticed.jpg
+  var reel_noticed_default = "./assets/posters/reel-noticed.jpg";
+
   // src/App.tsx
   var import_jsx_runtime27 = __toESM(require_jsx_runtime());
   var services = [
@@ -12618,7 +12624,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(on, { label: "\u0634\u063A\u0644 \u0645\u0634 \u0637\u0628\u064A\u0639\u064A", items: [{ src: banner_default, alt: "\u0628\u0627\u0646\u0631 \u0628\u0631\u0627\u0646\u062F \u0634\u063A\u0644 \u0645\u0634 \u0637\u0628\u064A\u0639\u064A" }] }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Vo, { label: "\u0625\u062D\u0646\u0627 \u0628\u0646\u0639\u0645\u0644 \u0625\u064A\u0647", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(_o, { children: [
-        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(qo, { children: "\u0628\u0646\u0642\u062F\u0645 \u0645\u062D\u062A\u0648\u0649 \u0625\u0628\u062F\u0627\u0639\u064A \u0628\u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064A: \u0645\u0646 \u0625\u0639\u0644\u0627\u0646\u0627\u062A \u0643\u0648\u0645\u064A\u062F\u064A\u0629 \u0648\u0645\u0648\u0627\u0642\u0641 \u063A\u064A\u0631 \u0645\u062A\u0648\u0642\u0639\u0629\u060C \u0644\u0625\u0639\u0644\u0627\u0646\u0627\u062A \u062F\u0631\u0627\u0645\u064A\u0629 \u0648\u0645\u0624\u062B\u0631\u0629 \u0648\u0623\u0641\u0643\u0627\u0631 \u062A\u0633\u0648\u064A\u0642\u064A\u0629 \u0645\u062E\u062A\u0644\u0641\u0629." }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(qo, { children: "\u0628\u0646\u0642\u062F\u0645 \u0645\u062D\u062A\u0648\u0649 \u0625\u0628\u062F\u0627\u0639\u064A: \u0645\u0646 \u0625\u0639\u0644\u0627\u0646\u0627\u062A \u0643\u0648\u0645\u064A\u062F\u064A\u0629 \u0648\u0645\u0648\u0627\u0642\u0641 \u063A\u064A\u0631 \u0645\u062A\u0648\u0642\u0639\u0629\u060C \u0644\u0625\u0639\u0644\u0627\u0646\u0627\u062A \u062F\u0631\u0627\u0645\u064A\u0629 \u0648\u0645\u0624\u062B\u0631\u0629 \u0648\u0623\u0641\u0643\u0627\u0631 \u062A\u0633\u0648\u064A\u0642\u064A\u0629 \u0645\u062E\u062A\u0644\u0641\u0629." }),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Wo, { items: [
           "\u0625\u0639\u0644\u0627\u0646\u0627\u062A \u062A\u0636\u062D\u0643\u0643",
           "\u062D\u0643\u0627\u064A\u0627\u062A \u062A\u0623\u062B\u0631 \u0641\u064A\u0643",
@@ -12628,7 +12634,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(qo, { children: "\u0644\u0648 \u0628\u062A\u062D\u0628 \u0627\u0644\u0623\u0641\u0643\u0627\u0631 \u0627\u0644\u0645\u062E\u062A\u0644\u0641\u0629\u060C \u0623\u0648 \u0639\u0646\u062F\u0643 \u0645\u0634\u0631\u0648\u0639 \u0648\u0639\u0627\u064A\u0632 \u062A\u0634\u0648\u0641\u0647 \u0628\u0634\u0643\u0644 \u0645\u0634 \u0637\u0628\u064A\u0639\u064A\u060C \u0641\u0623\u0646\u062A \u0641\u064A \u0627\u0644\u0645\u0643\u0627\u0646 \u0627\u0644\u0635\u062D." })
       ] }) }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(Vo, { label: "\u0645\u0646 \u0634\u063A\u0644\u0646\u0627", heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(on, { label: "\u0625\u0639\u0644\u0627\u0646 \u0627\u0644\u0648\u062D\u0648\u0634", title: "\u0625\u0639\u0644\u0627\u0646 \u0627\u0644\u0648\u062D\u0648\u0634", items: [{ src: monsters_default, alt: "\u0644\u0642\u0637\u0629 \u0645\u0646 \u0625\u0639\u0644\u0627\u0646 \u0627\u0644\u0648\u062D\u0648\u0634 \u0628\u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064A" }] }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(on, { label: "\u0625\u0639\u0644\u0627\u0646 \u0627\u0644\u0648\u062D\u0648\u0634", title: "\u0625\u0639\u0644\u0627\u0646 \u0627\u0644\u0648\u062D\u0648\u0634", items: [{ src: monsters_default, alt: "\u0644\u0642\u0637\u0629 \u0645\u0646 \u0625\u0639\u0644\u0627\u0646 \u0627\u0644\u0648\u062D\u0648\u0634" }] }),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Zo, { children: "\u0625\u0639\u0644\u0627\u0646 \u0627\u0644\u0648\u062D\u0648\u0634\u060C \u0623\u0648\u0644 \u0641\u064A\u062F\u064A\u0648\u0647\u0627\u062A\u0646\u0627. \u0627\u062A\u0646\u0634\u0631 \u0634\u0648\u0631\u062A \u0639\u0644\u0649 \u0642\u0646\u0627\u0629 \u0627\u0644\u064A\u0648\u062A\u064A\u0648\u0628." }),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Eo, { href: "https://youtube.com/shorts/DKhPFTNWFVQ", variant: "secondary", children: "\u0634\u0648\u0641 \u0627\u0644\u0641\u064A\u062F\u064A\u0648 \u0639\u0644\u0649 \u064A\u0648\u062A\u064A\u0648\u0628" })
       ] }),
@@ -12673,7 +12679,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(Vo, { label: "\u0627\u0644\u0628\u0646\u062A \u0627\u0644\u0643\u0628\u064A\u0631\u0629 | \u0625\u062D\u0646\u0627 \u0634\u0627\u064A\u0641\u064A\u0646\u0650\u0643 \u2764\uFE0F", heading: true, children: [
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Film, { load: loadEldestDaughter, poster: eldest_daughter_default, label: "\u0641\u064A\u0644\u0645 \u0627\u0644\u0628\u0646\u062A \u0627\u0644\u0643\u0628\u064A\u0631\u0629" }),
-        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Zo, { children: "\u062D\u0643\u0627\u064A\u0629 \u062A\u0645\u062B\u064A\u0644\u064A\u0629 \u0628\u0635\u0648\u0631 \u0645\u0648\u0644\u0651\u062F\u0629 \u0628\u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064A." })
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Zo, { children: "\u0641\u064A\u0644\u0645 \u0642\u0635\u064A\u0631 \u0639\u0646 \u0627\u0644\u0628\u0646\u062A \u0627\u0644\u0643\u0628\u064A\u0631\u0629 \u0627\u0644\u0644\u064A \u0627\u0644\u0628\u064A\u062A \u0643\u0644\u0647 \u0628\u064A\u062A\u0633\u0646\u062F \u0639\u0644\u064A\u0647\u0627\u060C \u0648\u0645\u062D\u062F\u0634 \u0628\u064A\u0633\u0623\u0644 \u0647\u064A \u0639\u0627\u064A\u0632\u0629 \u0625\u064A\u0647." })
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(Vo, { label: "\u0645\u064A\u0646 \u0628\u064A\u0637\u0645\u0646 \u0639\u0644\u064A\u0647\u0627\u061F", heading: true, children: [
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Film, { load: loadWifeFilm, poster: wife_film_default, label: "\u0641\u064A\u0644\u0645 \u0645\u064A\u0646 \u0628\u064A\u0637\u0645\u0646 \u0639\u0644\u064A\u0647\u0627" }),
@@ -12698,6 +12704,24 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           "\u0639\u0646\u062F\u0643 \u0645\u0634\u0631\u0648\u0639\u061F \u0627\u0628\u0639\u062A\u064A\u0644\u0646\u0627 \u0648\u0646\u0637\u0644\u0639 \u0644\u0647 \u0641\u0643\u0631\u0629 \u0628\u0639\u064A\u062F \u0639\u0646 \u0627\u0644\u0645\u0639\u062A\u0627\u062F \u{1F4E9}"
         ] }) })
       ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(Vo, { label: "\u0628\u0648\u062F\u0643\u0627\u0633\u062A \u00AB\u0627\u0644\u0643\u0644\u0627\u0645 \u0627\u0644\u0644\u064A \u0645\u0628\u0646\u0642\u0648\u0644\u0648\u0634\u00BB", heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(on, { label: "\u0628\u0648\u062F\u0643\u0627\u0633\u062A \u0627\u0644\u0643\u0644\u0627\u0645 \u0627\u0644\u0644\u064A \u0645\u0628\u0646\u0642\u0648\u0644\u0648\u0634", items: [{ src: podcast_cover_default, alt: "\u063A\u0644\u0627\u0641 \u0628\u0648\u062F\u0643\u0627\u0633\u062A \u0627\u0644\u0643\u0644\u0627\u0645 \u0627\u0644\u0644\u064A \u0645\u0628\u0646\u0642\u0648\u0644\u0648\u0634" }] }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(_o, { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(qo, { children: "\u0628\u0648\u062F\u0643\u0627\u0633\u062A \u0645\u0646 \u00AB\u0634\u063A\u0644 \u0645\u0634 \u0637\u0628\u064A\u0639\u064A\u00BB \u0639\u0646 \u0627\u0644\u0643\u0644\u0627\u0645 \u0627\u0644\u0644\u064A \u0628\u0646\u062D\u0628\u0633\u0647: \u062D\u0627\u062C\u0627\u062A \u0628\u062A\u062D\u0635\u0644 \u0643\u0644 \u064A\u0648\u0645 \u0648\u0645\u062D\u062F\u0634 \u0628\u064A\u062A\u0643\u0644\u0645 \u0639\u0646\u0647\u0627." }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Wo, { items: [
+            "\u0627\u0644\u062D\u0644\u0642\u0629 \u0661: \u0644\u064A\u0647 \u0628\u0646\u0642\u0648\u0644 \u062D\u0627\u0636\u0631 \u0648\u0625\u062D\u0646\u0627 \u0645\u0634 \u0642\u0627\u062F\u0631\u064A\u0646\u061F",
+            "\u0627\u0644\u062D\u0644\u0642\u0629 \u0662: \u0644\u0633\u0647 \u0634\u0627\u064A\u0641\u0629 \u0627\u0644\u0631\u0633\u0627\u0644\u0629 \u0648\u0645\u0631\u062F\u062A\u0634 \u0639\u0644\u064A\u0647\u0627"
+          ] })
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Eo, { href: "https://youtu.be/8jDKnrd046M", variant: "secondary", children: "\u0627\u0644\u062D\u0644\u0642\u0629 \u0661 \u0639\u0644\u0649 \u064A\u0648\u062A\u064A\u0648\u0628" }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Eo, { href: "https://youtu.be/vLS35js-Ock", variant: "secondary", children: "\u0627\u0644\u062D\u0644\u0642\u0629 \u0662 \u0639\u0644\u0649 \u064A\u0648\u062A\u064A\u0648\u0628" })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(Vo, { label: "\u0627\u0644\u0633\u062A \u0627\u0644\u0644\u064A \u0645\u062D\u062F\u0634 \u062D\u0627\u0633\u0633 \u0628\u064A\u0647\u0627 \u2764\uFE0F", heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(on, { label: "\u0631\u064A\u0644 \u0627\u0644\u0633\u062A \u0627\u0644\u0644\u064A \u0645\u062D\u062F\u0634 \u062D\u0627\u0633\u0633 \u0628\u064A\u0647\u0627", items: [{ src: reel_noticed_default, alt: "\u0644\u0642\u0637\u0629 \u0645\u0646 \u0631\u064A\u0644 \u0627\u0644\u0633\u062A \u0627\u0644\u0644\u064A \u0645\u062D\u062F\u0634 \u062D\u0627\u0633\u0633 \u0628\u064A\u0647\u0627" }] }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Zo, { children: "\u0631\u064A\u0644 \u0642\u0635\u064A\u0631 \u0639\u0646 \u0633\u062A \u0634\u0627\u064A\u0644\u0629 \u0627\u0644\u0628\u064A\u062A \u0643\u0644\u0647 \u0648\u0645\u062D\u062F\u0634 \u0648\u0627\u062E\u062F \u0628\u0627\u0644\u0647 \u0645\u0646 \u062A\u0639\u0628\u0647\u0627. \u0627\u062A\u0646\u0634\u0631 \u0639\u0644\u0649 \u0635\u0641\u062D\u0629 \u00AB\u0634\u063A\u0644 \u0645\u0634 \u0637\u0628\u064A\u0639\u064A\u00BB \u0648\u064A\u0648\u062A\u064A\u0648\u0628." }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Eo, { href: "https://youtube.com/shorts/b5iibTP3g80", variant: "secondary", children: "\u0634\u0648\u0641 \u0627\u0644\u0631\u064A\u0644 \u0639\u0644\u0649 \u064A\u0648\u062A\u064A\u0648\u0628" }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Eo, { href: "https://www.facebook.com/reel/1896973041452769/", variant: "secondary", children: "\u0634\u0648\u0641 \u0627\u0644\u0631\u064A\u0644 \u0639\u0644\u0649 \u0641\u064A\u0633\u0628\u0648\u0643" })
+      ] }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Vo, { label: "\u062E\u062F\u0645\u0627\u062A\u0646\u0627", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Ho, { children: services.map((service) => /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Bo, { number: service.number, name: service.name, detail: service.detail }, service.number)) }) }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(Vo, { label: "\u0643\u0644\u0645\u0646\u0627", heading: true, children: [
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(_o, { children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(qo, { children: "\u0639\u0646\u062F\u0643 \u0645\u062D\u0644 \u0623\u0648 \u0628\u0631\u0627\u0646\u062F \u0648\u0639\u0627\u064A\u0632 \u0625\u0639\u0644\u0627\u0646 \u0645\u0634 \u0637\u0628\u064A\u0639\u064A\u061F \u0627\u0628\u0639\u062A\u0644\u0646\u0627 \u0639\u0644\u0649 \u0648\u0627\u062A\u0633\u0627\u0628 \u0648\u0647\u0646\u0638\u0628\u0637\u0644\u0643 \u0641\u0643\u0631\u0629 \u062A\u0644\u064A\u0642 \u0628\u064A\u0643." }) }),
@@ -12706,11 +12730,11 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           "\u062A\u0627\u0628\u0639\u0646\u0627 \u0639\u0644\u0649 ",
           /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(rn, { href: "https://www.facebook.com/profile.php?id=61596904195570", children: "\u0635\u0641\u062D\u0629 \u0627\u0644\u0641\u064A\u0633\u0628\u0648\u0643" }),
           " \u0648",
-          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(rn, { href: "https://www.youtube.com/@\u0634\u063A\u0644\u0645\u0634\u0637\u0628\u064A\u0639\u064A", children: "\u0642\u0646\u0627\u0629 \u0627\u0644\u064A\u0648\u062A\u064A\u0648\u0628" }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(rn, { href: "https://www.youtube.com/channel/UC49TcejzuGcREoEMOWH_OvA", children: "\u0642\u0646\u0627\u0629 \u0627\u0644\u064A\u0648\u062A\u064A\u0648\u0628" }),
           "."
         ] }) })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Jo, { children: "\u0627\u0644\u0644\u064A\u0646\u0643\u0627\u062A \u0648\u0627\u0644\u0641\u064A\u062F\u064A\u0648 \u0627\u062A\u0623\u0643\u062F\u062A \u0645\u0646\u0647\u0627 \u064A\u0648\u0645 22 \u0646\u0648\u0641\u0645\u0628\u0631 2026." })
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Jo, { children: "\u0627\u0644\u0644\u064A\u0646\u0643\u0627\u062A \u0648\u0627\u0644\u0641\u064A\u062F\u064A\u0648 \u0627\u062A\u0623\u0643\u062F\u062A \u0645\u0646\u0647\u0627 \u064A\u0648\u0645 1 \u064A\u0646\u0627\u064A\u0631 2027." })
     ] });
   }
 
